@@ -3,7 +3,7 @@ Scrapes YouTube video IDs from a list of channels using [yt-dlp](https://github.
 
 ## Instructions
 1. Download `ids.py`.
-2. In the same directory as `ids.py`, create a file named `batch.txt` with a list of YouTube links (channels or videos), one per line. Normal yt-dlp batch file rules apply: lines starting with "#", ";", or "]" will be considered comments and ignored.
+2. In the same directory as `ids.py`, create a file named `batch.txt` with a list of YouTube links (channels or videos), one per line. Normal yt-dlp batch file rules apply: lines starting with `#`, `;`, or `]` will be considered comments and ignored.
 3. Run `ids.py`. It will create a file named `ids.txt` with a list of IDs in standard yt-dlp archive format (`platform ID`, e.g. `youtube dQw4w9WgXcQ`. If a file named `ids.txt` already exists, it will skip videos that are already listed in that file and will append new IDs to the end.
 
 ## Details
